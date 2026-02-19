@@ -1,7 +1,9 @@
 {
+    // VS Code launch configuration for debugging Python Azure Functions
     "version": "0.2.0",
     "configurations": [
         {
+            // Attach debugger to running Python Functions
             "name": "Attach to Python Functions",
             "type": "debugpy",
             "request": "attach",

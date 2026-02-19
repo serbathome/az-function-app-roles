@@ -1,9 +1,16 @@
 {
+    // Path to deploy from
     "azureFunctions.deploySubpath": ".",
+    // Build during deployment
     "azureFunctions.scmDoBuildDuringDeployment": true,
+    // Python virtual environment folder
     "azureFunctions.pythonVenv": ".venv",
+    // Project language
     "azureFunctions.projectLanguage": "Python",
+    // Azure Functions runtime version
     "azureFunctions.projectRuntime": "~4",
+    // Debugger console options
     "debug.internalConsoleOptions": "neverOpen",
+    // Language model version
     "azureFunctions.projectLanguageModel": 2
 }
