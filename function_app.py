@@ -10,6 +10,11 @@ app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
 
 @app.route(route="read_secret")
 def read_secret(req: func.HttpRequest) -> func.HttpResponse:
+    """
+    HTTP-triggered function to read a secret from Azure Key Vault.
+    Validates user principal and role, then fetches the 'master' secret.
+    Returns 401 if unauthorized, 403 if lacking role, 500 on Key Vault error.
+    """
     principal_header = req.headers.get('X-MS-CLIENT-PRINCIPAL', '')
     if not principal_header:
         return func.HttpResponse("Unauthorized", status_code=401)
