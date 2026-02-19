@@ -1,14 +1,18 @@
 {
+  // Azure Functions host configuration version
   "version": "2.0",
   "logging": {
     "applicationInsights": {
       "samplingSettings": {
+        // Enable Application Insights sampling
         "isEnabled": true,
+        // Exclude 'Request' type logs from sampling
         "excludedTypes": "Request"
       }
     }
   },
   "extensionBundle": {
+    // Use the specified extension bundle for Azure Functions
     "id": "Microsoft.Azure.Functions.ExtensionBundle",
     "version": "[4.*, 5.0.0)"
   }

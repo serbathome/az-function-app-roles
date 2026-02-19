@@ -2,6 +2,9 @@
 # Ref: aka.ms/functions-azure-monitor-python
 # azure-monitor-opentelemetry
 
+# Azure Functions Python SDK
 azure-functions
+# Azure Key Vault secrets client
 azure-keyvault-secrets
+# Azure Identity for authentication
 azure-identity
