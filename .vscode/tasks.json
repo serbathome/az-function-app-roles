@@ -1,7 +1,9 @@
+// VS Code tasks configuration for Azure Functions project
 {
 	"version": "2.0.0",
 	"tasks": [
 		{
+			// Task to start the Azure Functions host
 			"type": "func",
 			"label": "func: host start",
 			"command": "host start",
@@ -10,6 +12,7 @@
 			"dependsOn": "pip install (functions)"
 		},
 		{
+			// Task to install Python dependencies from requirements.txt
 			"label": "pip install (functions)",
 			"type": "shell",
 			"osx": {

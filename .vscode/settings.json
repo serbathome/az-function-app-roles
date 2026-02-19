@@ -1,9 +1,10 @@
+// VS Code settings for Azure Functions Python project
 {
-    "azureFunctions.deploySubpath": ".",
-    "azureFunctions.scmDoBuildDuringDeployment": true,
-    "azureFunctions.pythonVenv": ".venv",
-    "azureFunctions.projectLanguage": "Python",
-    "azureFunctions.projectRuntime": "~4",
-    "debug.internalConsoleOptions": "neverOpen",
-    "azureFunctions.projectLanguageModel": 2
+    "azureFunctions.deploySubpath": ".", // Subpath to deploy
+    "azureFunctions.scmDoBuildDuringDeployment": true, // Build during deployment
+    "azureFunctions.pythonVenv": ".venv", // Python virtual environment folder
+    "azureFunctions.projectLanguage": "Python", // Project language
+    "azureFunctions.projectRuntime": "~4", // Azure Functions runtime version
+    "debug.internalConsoleOptions": "neverOpen", // Never open internal debug console
+    "azureFunctions.projectLanguageModel": 2 // Language model version
 }
