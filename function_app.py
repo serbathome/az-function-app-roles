@@ -8,6 +8,8 @@ from azure.identity import DefaultAzureCredential
 
 app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
 
+# HTTP-triggered Azure Function endpoint for reading a secret from Azure Key Vault.
+# Requires 'Secrets.Reader' role in the user's claims.
 @app.route(route="read_secret")
 def read_secret(req: func.HttpRequest) -> func.HttpResponse:
     principal_header = req.headers.get('X-MS-CLIENT-PRINCIPAL', '')
